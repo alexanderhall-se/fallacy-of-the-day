@@ -86,11 +86,11 @@ Kirk drew a picture of a fish and a human and with effusive disdain asked Richar
 
 ### Definition
 
-Moving the goalposts to create exceptions when a claim is shown to be false.
+Making an unjustified exception to a rule or standard when it challenges your claim.
 
 ### Example
 
-Edward Johns claimed to be psychic, but when his 'abilities' were tested under proper scientific conditions, they magically disappeared. Edward explained this saying that one had to have faith in his abilities for them to work.
+“My method predicts stock prices accurately.” After several predictions fail: “Those failures don’t count because the market was behaving unpredictably.”
 
 ## loaded question
 
@@ -100,7 +100,7 @@ Asking a question that has an assumption built into it so that it can't be answe
 
 ### Example
 
-Grace and Helen were both romantically interested in Brad. One day, with Brad sitting within earshot, Grace asked in an inquisitive tone whether Helen was having any problems with a drug habit.
+During a televised debate, one candidate asks the other, “When did you stop misleading voters?” Any direct answer accepts the unproven assumption that the opponent has been misleading voters.
 
 ## burden of proof
 

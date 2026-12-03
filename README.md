@@ -8,6 +8,7 @@ Wallpapers and screensaver images for any device, helping you recognise and beco
 
 - **wallpapers/** — finished PNGs.
 - **[source.md](source.md)** — editable names, definitions, and examples.
+- **[REVIEW.md](REVIEW.md)** — checklist for reviewing the source wording.
 - **assets/background.png** — shared illustration.
 - **scripts/generate.cjs** — typography and layout renderer.
 
