@@ -1,6 +1,8 @@
 # Fallacy of the Day
 
-Wallpapers and screensaver images for any device, helping you recognise and become familiar with logical fallacies.
+Wallpapers and screensaver images helping you recognize and become familiar with logical fallacies.
+
+For regular reminders, set the images as your operating system’s screensaver and enable a slideshow that rotates between them regularly.
 
 24 minimalist designs, one fallacy per image. Generate them at your screen's resolution, with space reserved above and below the text for the clock and sign-in controls. The included PNGs are 2880 × 1864.
 
