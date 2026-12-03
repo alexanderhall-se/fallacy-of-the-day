@@ -53,12 +53,19 @@ async function text(value, font, color, width, spacing) {
 }
 
 async function layout(entry, width, height, scale) {
-  const column = Math.max(1, Math.floor(Math.min(width * 0.8, 1680 * Math.min(width / 2200, height / 1864))));
+  const portrait = height > width;
+  const column = Math.max(1, Math.floor(portrait ? width * 0.86 : Math.min(width * 0.8, 1680 * Math.min(width / 2200, height / 1864))));
   const left = Math.round((width - column) / 2);
-  const top = Math.ceil(height * 660 / 1864);
-  const limit = Math.floor(height * 1210 / 1864);
+  const top = Math.ceil(height * (portrait ? 0.30 : 660 / 1864));
+  const limit = Math.floor(height * (portrait ? 0.74 : 1210 / 1864));
   const [name, definition, example] = entry;
-  const specs = [
+  // Portrait uses the available vertical space instead of shrinking the desktop column.
+  const specs = portrait ? [
+    ['Fallacy of the Day', 'Helvetica Neue', 30, '#436273', 22],
+    [name, 'Optima Bold', 88, '#17394a', 32],
+    [definition, 'Helvetica Neue Medium', 46, '#1c4052', 28],
+    [example, 'Helvetica Neue', 42, '#36566a', 0]
+  ] : [
     ['Fallacy of the Day', 'Helvetica Neue', 26, '#436273', 30],
     [name, 'Optima Bold', 76, '#17394a', 36],
     [definition, 'Helvetica Neue Medium', 36, '#1c4052', 34],
@@ -81,7 +88,8 @@ async function main() {
   const { width, height, custom } = config;
   const entries = readEntries();
   // Fit every entry before writing output; share one type scale across the collection.
-  let scale = Math.min(width / 2200, height / 1864);
+  const portrait = height > width;
+  let scale = portrait ? Math.min(width / 1080, height / 1920) : Math.min(width / 2200, height / 1864);
   let layouts;
   for (let attempt = 0; attempt < 100; attempt++) {
     layouts = [];
@@ -105,7 +113,7 @@ async function main() {
   }
   const auditDir = custom ? root : 'build';
   fs.mkdirSync(auditDir, { recursive: true });
-  fs.writeFileSync(path.join(auditDir, 'layout-audit.json'), JSON.stringify({ resolution: [width, height], scale, entries: audit }, null, 2));
+  fs.writeFileSync(path.join(auditDir, 'layout-audit.json'), JSON.stringify({ resolution: [width, height], layout: portrait ? 'portrait' : 'landscape', scale, entries: audit }, null, 2));
   const thumbs = [];
   for (let i = 0; i < audit.length; i++) {
     // Contain avoids stretching or cropping unusual screen ratios in the overview.
