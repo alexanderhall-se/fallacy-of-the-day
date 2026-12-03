@@ -11,7 +11,7 @@
 
 ## Change wording and regenerate
 
-Requires Node.js 20+ and npm. For matching typography, run on macOS with Helvetica Neue and Optima installed; other systems may substitute fonts.
+Requires Node.js 20+ and npm. For matching typography, run on macOS with Helvetica Neue and Optima installed; other systems may substitute fonts. The checked-in PNGs are the original delivered collection; regeneration may have small rendering differences across library or system versions.
 
 ```sh
 npm ci
