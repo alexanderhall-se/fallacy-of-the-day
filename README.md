@@ -34,7 +34,7 @@ npm run generate -- --width 1080 --height 1920
 
 Custom sizes go in `build/WIDTHxHEIGHT/`, with a `wallpapers/` folder, collection preview, individual preview, and layout audit. They do not overwrite the included originals. With no arguments, the generator rebuilds `wallpapers/` at the default 2880 × 1864 resolution.
 
-Landscape, portrait, square, and ultrawide layouts keep the upper 35% and lower 35% free of text for lock-screen controls. The background keeps its proportions and crops to fill the screen; narrow or wide crops may hide the corner illustration. Previews preserve the selected aspect ratio.
+Landscape, portrait, square, and ultrawide layouts keep the upper 35% and lower 35% free of text for lock-screen controls. The background keeps its proportions and crops to fill the screen, anchored to the lower-right corner so the statue stays visible in portrait and ultrawide layouts. Previews preserve the selected aspect ratio.
 
 Dimensions must be positive integers, with at most 100 million pixels per image. Extremely small sizes that cannot hold the text are rejected. Small images can have tiny text; use your screen's native pixel resolution. Actual lock-screen controls vary by operating system and settings.
 

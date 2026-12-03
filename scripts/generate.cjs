@@ -93,8 +93,8 @@ async function main() {
   const root = custom ? path.join('build', `${width}x${height}`) : '.';
   const dest = path.join(root, 'wallpapers');
   fs.mkdirSync(dest, { recursive: true });
-  // Cover preserves the artwork proportions; portrait and ultrawide screens crop its edges.
-  const bg = await sharp('assets/background.png').resize(width, height, { fit: 'cover', position: 'centre' }).png().toBuffer();
+  // Cover preserves proportions; anchor the crop to keep the lower-right statue visible.
+  const bg = await sharp('assets/background.png').resize(width, height, { fit: 'cover', position: 'southeast' }).png().toBuffer();
   const audit = [];
   for (let i = 0; i < entries.length; i++) {
     const [name, definition, example] = entries[i];
