@@ -220,7 +220,7 @@ Using personal experience or an isolated example instead of a valid argument, es
 
 ### Example
 
-Jason said that that was all cool and everything, but his grandfather smoked, like, 30 cigarettes a day and lived until 97 - so don't believe everything you read about meta analyses of sound studies showing proven causal relationships.
+Jason dismisses research on the dangers of smoking, saying his grandfather smoked 30 cigarettes a day and lived to 97.
 
 ## the texas sharpshooter
 
