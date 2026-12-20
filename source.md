@@ -130,7 +130,7 @@ Believing that 'runs' occur to statistically independent phenomena such as roule
 
 ### Example
 
-Red had come up six times in a row on the roulette wheel, so Greg knew that it was close to certain that black would be next up. Suffering an economic form of natural selection with this thinking, he soon lost all of his savings.
+Two colleagues flip a fair coin each Friday to decide who closes. After closing three Fridays in a row, one assumes the other is more likely to close next week.
 
 ## bandwagon
 
