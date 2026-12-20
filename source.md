@@ -210,7 +210,7 @@ Making the argument that because something is 'natural' it is therefore valid, j
 
 ### Example
 
-The medicine man rolled into town on his bandwagon offering various natural remedies, such as very special plain water. He said that it was only natural that people should be wary of 'artificial' medicines such as antibiotics.
+The medicine man rolled into town on his bandwagon offering various natural remedies, such as herbal detox drops. He said that it was only natural that people should be wary of 'artificial' medicines such as antibiotics.
 
 ## anecdotal
 
