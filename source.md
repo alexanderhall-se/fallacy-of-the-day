@@ -190,7 +190,7 @@ Where two alternative states are presented as the only possibilities, when in fa
 
 ### Example
 
-Whilst rallying support for his plan to fundamentally undermine citizens' rights, the Supreme Leader told the people they were either on his side, or on the side of the enemy.
+When an employee questions the deadline, their manager replies, “Either you’re committed to this project or you don’t care whether we succeed.”
 
 ## begging the question
 
