@@ -160,7 +160,7 @@ Assuming that what's true about one part of something has to be applied to all, 
 
 ### Example
 
-Daniel was a precocious child and had a liking for logic. He reasoned that atoms are invisible, and that he was made of atoms and therefore invisible too. Unfortunately, despite his thinky skills, he lost the game of hide and go seek.
+Daniel was a precocious child and had a liking for logic. He reasoned that atoms are invisible, and that he was made of atoms and therefore invisible too. Despite this reasoning, he lost the game of hide and go seek.
 
 ## no true scotsman
 
@@ -170,7 +170,7 @@ Making what could be called an appeal to purity as a way to dismiss relevant cri
 
 ### Example
 
-Angus declares that Scotsmen do not put sugar on their porridge, to which Lachlan points out that he is a Scotsman and puts sugar on his porridge. Furious, like a true Scot, Angus yells that no true Scotsman sugars his porridge.
+Angus declares that Scotsmen do not put sugar on their porridge, to which Lachlan points out that he is a Scotsman and puts sugar on his porridge. Angus responds that no true Scotsman would put sugar on his porridge, dismissing the counterexample rather than revising his claim.
 
 ## genetic
 
