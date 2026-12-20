@@ -242,3 +242,12 @@ Saying that a compromise, or middle point, between two extremes is the truth.
 
 Holly said that vaccinations caused autism in children, but her scientifically well-read friend Caleb said that this claim had been debunked and proven false. Their friend Alice offered a compromise that vaccinations cause some autism.
 
+## regression fallacy
+
+### Definition
+
+Attributing a return toward typical results to an intervention, without establishing that the intervention caused the change.
+
+### Example
+
+After a year with unusually high traffic deaths, a mayor introduces a road-safety campaign. When deaths fall the following year, the mayor declares the campaign a success without checking whether the decrease exceeds normal year-to-year variation.
