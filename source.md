@@ -2,7 +2,7 @@
 
 Edit the plain-text names, definitions, and examples below, keeping the heading structure. Run `npm run generate` to rebuild the wallpapers. Paragraph line breaks are treated as spaces.
 
-## strawman
+## strawman argument
 
 ### Definition
 
@@ -102,7 +102,7 @@ Asking a question that has an assumption built into it so that it can't be answe
 
 During a televised debate, one candidate asks the other, “When did you stop misleading voters?” Any direct answer accepts the unproven assumption that the opponent has been misleading voters.
 
-## burden of proof
+## shifting the burden of proof
 
 ### Definition
 
@@ -110,7 +110,7 @@ Saying that the burden of proof lies not with the person making the claim, but w
 
 ### Example
 
-Bertrand declares that a teapot is, at this very moment, in orbit around the Sun between the Earth and Mars, and that because no one can prove him wrong his claim is therefore a valid one.
+A supplement seller claims that their product prevents colds. When asked for evidence, they reply that no one has proved it doesn’t work, so their claim should be accepted.
 
 ## ambiguity
 
@@ -126,7 +126,7 @@ When the judge asked the defendant why he hadn't paid his parking fines, he said
 
 ### Definition
 
-Believing that 'runs' occur to statistically independent phenomena such as roulette wheel spins.
+Believing that past outcomes change the odds of future independent events.
 
 ### Example
 
@@ -140,7 +140,7 @@ Appealing to popularity or the fact that many people do something as an attempte
 
 ### Example
 
-Shamus pointed a drunken finger at Sean and asked him to explain how so many people could believe in leprechauns if they're only a silly old superstition. Sean, however, had had a few too many Guinness himself and fell off his chair.
+Shamus pointed a drunken finger at Sean and asked him to explain how so many people could believe in leprechauns if they're only a silly old superstition.
 
 ## appeal to authority
 
@@ -160,7 +160,7 @@ Assuming that what's true about one part of something has to be applied to all, 
 
 ### Example
 
-Daniel was a precocious child and had a liking for logic. He reasoned that atoms are invisible, and that he was made of atoms and therefore invisible too. Despite this reasoning, he lost the game of hide and go seek.
+Daniel was a precocious child and had a liking for logic. He reasoned that atoms are invisible, and that he was made of atoms and therefore invisible too. Much to his disappointment, he was quickly found during a game of hide and seek.
 
 ## no true scotsman
 
@@ -200,7 +200,7 @@ A circular argument in which the conclusion is included in the premise.
 
 ### Example
 
-The word of Zorbo the Great is flawless and perfect. We know this because it says so in The Great and Infallible Book of Zorbo's Best and Most Truest Things that are Definitely True and Should Not Ever Be Questioned.
+Someone argues that a newspaper is trustworthy because it only publishes accurate reporting. When asked how they know its reporting is accurate, they reply that it’s a trustworthy newspaper.
 
 ## appeal to nature
 
@@ -210,9 +210,9 @@ Making the argument that because something is 'natural' it is therefore valid, j
 
 ### Example
 
-The medicine man rolled into town on his bandwagon offering various natural remedies, such as herbal detox drops. He said that it was only natural that people should be wary of 'artificial' medicines such as antibiotics.
+A seller promotes herbal detox drops as safer than conventional medicines simply because their ingredients are natural.
 
-## anecdotal
+## anecdotal evidence
 
 ### Definition
 

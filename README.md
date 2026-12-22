@@ -15,7 +15,7 @@ Minimalist designs, one fallacy per image. Generate them at your screen's resolu
 
 ## Change wording and regenerate
 
-Requires Node.js 20+ and npm. For matching typography, run on macOS with Helvetica Neue and Optima installed; other systems may substitute fonts. The checked-in PNGs are the original delivered collection; regeneration may have small rendering differences across library or system versions.
+Requires Node.js 20+ and npm. For matching typography, run on macOS with Helvetica Neue and Optima installed; other systems may substitute fonts. The checked-in PNGs are generated from the reviewed wording in source.md; regeneration may have small rendering differences across library or system versions.
 
 ```sh
 npm ci
