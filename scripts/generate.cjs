@@ -123,6 +123,7 @@ async function main() {
   await sharp({ create: { width: 2400, height: Math.ceil(audit.length / 4) * 397, channels: 3, background: '#f0f5f7' } })
     .composite(thumbs).png().toFile(path.join(root, 'collection-preview.png'));
   await sharp(path.join(dest, audit[0].filename)).resize({ width: 1440, height: 932, fit: 'inside' }).png().toFile(path.join(auditDir, 'wallpaper-preview.png'));
+  if (!custom) require('./gallery.cjs').writeGallery(audit);
   console.log(`Generated ${audit.length} wallpapers at ${width} × ${height} in ${dest}`);
 }
 main().catch(error => { console.error(error.message); process.exitCode = 1; });

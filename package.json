@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "generate": "node scripts/generate.cjs"
+    "generate": "node scripts/generate.cjs",
+    "gallery": "node scripts/gallery.cjs"
   },
   "engines": {
     "node": ">=20"

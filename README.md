@@ -6,12 +6,26 @@ For regular reminders, set the images as your operating system’s screensaver a
 
 Minimalist designs, one fallacy per image. Generate them at your screen's resolution, with space reserved above and below the text for the clock and sign-in controls. The included PNGs are 2880 × 1864.
 
-![Collection preview](collection-preview.png)
+<!-- gallery:start -->
+[![strawman argument wallpaper](wallpapers/01-strawman-argument.png)](gallery/01-strawman-argument.md)
+
+[← Previous](gallery/25-regression-fallacy.md) · **1 / 25** · [Next →](gallery/02-false-cause.md) · [Browse the collection](gallery/01-strawman-argument.md)
+
+Click the image to browse individual wallpapers. Use the arrow links above or below each image to move through the collection.
+
+<details>
+<summary>Show all 25 wallpapers</summary>
+
+![Collection overview](collection-preview.png)
+
+</details>
+<!-- gallery:end -->
 
 - **wallpapers/** — finished PNGs.
 - **[source.md](source.md)** — editable names, definitions, and examples.
 - **assets/background.png** — shared illustration.
 - **scripts/generate.cjs** — typography and layout renderer.
+- **gallery/** — individual wallpaper previews with previous/next navigation.
 
 ## Change wording and regenerate
 
@@ -23,7 +37,7 @@ npm ci
 npm run generate
 ```
 
-This rebuilds the PNGs and collection preview from `source.md`. No API key is required. Text wraps to fit the screen and automatically scales down as a collection to keep every entry within the reserved middle band. If you rename or remove an entry, delete its old PNG from `wallpapers/` before committing.
+This rebuilds the PNGs, collection preview, and linked gallery from `source.md`. Run `npm run gallery` to refresh only the gallery and README preview. No API key is required. Text wraps to fit the screen and automatically scales down as a collection to keep every entry within the reserved middle band. If you rename or remove an entry, delete its old PNG from `wallpapers/` before committing.
 
 ## Other screen resolutions
 
