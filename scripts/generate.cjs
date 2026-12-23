@@ -66,15 +66,15 @@ async function layout(entry, width, height, scale) {
     [definition, 'Helvetica Neue Medium', 46, '#1c4052', 28],
     [example, 'Helvetica Neue', 42, '#36566a', 0]
   ] : [
-    ['Fallacy of the Day', 'Helvetica Neue', 26, '#436273', 30],
-    [name, 'Optima Bold', 76, '#17394a', 36],
-    [definition, 'Helvetica Neue Medium', 36, '#1c4052', 34],
-    [example, 'Helvetica Neue', 31, '#36566a', 0]
+    ['Fallacy of the Day', 'Helvetica Neue', 39, '#436273', 40, 0],
+    [name, 'Optima Bold', 76, '#17394a', 24, 10],
+    [definition, 'Helvetica Neue Medium', 36, '#1c4052', 40, 12],
+    [example, 'Helvetica Neue', 31, '#36566a', 0, 14]
   ];
   let y = top;
   const placements = [];
-  for (const [value, family, size, color, gap] of specs) {
-    const rendered = await text(value, `${family} ${size * scale}`, color, column, Math.max(0, Math.round(10 * scale)));
+  for (const [value, family, size, color, gap, spacing = 10] of specs) {
+    const rendered = await text(value, `${family} ${size * scale}`, color, column, Math.max(0, Math.round(spacing * scale)));
     placements.push({ ...rendered, left, top: y });
     y += rendered.height + Math.round(gap * scale);
   }
