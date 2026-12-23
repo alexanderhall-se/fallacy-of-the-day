@@ -7,7 +7,7 @@ For regular reminders, set the images as your operating system’s screensaver a
 Minimalist designs, one fallacy per image. Generate them at your screen's resolution, with space reserved above and below the text for the clock and sign-in controls. The included PNGs are 2880 × 1864.
 
 <!-- gallery:start -->
-## Examples
+## Example
 
 [![strawman argument wallpaper](wallpapers/01-strawman-argument.png)](wallpapers/01-strawman-argument.png)
 
